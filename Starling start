@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starling Start | Launch Your Vision</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background: #0f172a; color: white; }
+        .glass { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .bird-gradient { background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%); }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-center p-6">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full p-6 flex justify-between items-center max-w-6xl">
+        <div class="text-2xl font-bold tracking-tighter uppercase">Starling<span class="text-indigo-500">Start</span></div>
+        <div class="hidden md:flex gap-8 text-sm font-medium opacity-70">
+            <a href="#" class="hover:opacity-100 transition">Services</a>
+            <a href="#" class="hover:opacity-100 transition">Our Flock</a>
+            <a href="#" class="hover:opacity-100 transition">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <main class="text-center max-w-3xl mt-20">
+        <div class="bird-gradient w-16 h-16 rounded-2xl mx-auto mb-8 flex items-center justify-center shadow-lg shadow-indigo-500/20">
+            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path></svg>
+        </div>
+        <h1 class="text-5xl md:text-7xl font-bold mb-6 tracking-tight">The sky is no longer <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-purple-400">the limit.</span></h1>
+        <p class="text-lg md:text-xl text-slate-400 mb-10 leading-relaxed">Starling Start provides the coordination, speed, and precision early-stage ventures need to take flight and dominate their industry.</p>
+        
+        <div class="flex flex-col md:flex-row gap-4 justify-center">
+            <a href="mailto:hello@starlingstart.com" class="px-8 py-4 bg-white text-black font-bold rounded-full hover:bg-indigo-500 hover:text-white transition-all duration-300">Join the Migration</a>
+            <a href="#" class="px-8 py-4 glass rounded-full font-medium hover:bg-white/10 transition">View Portfolio</a>
+        </div>
+    </main>
+
+    <!-- Feature Grid -->
+    <section class="grid md:grid-cols-3 gap-6 max-w-6xl mt-24">
+        <div class="glass p-8 rounded-3xl">
+            <h3 class="text-xl font-bold mb-2">Incubation</h3>
+            <p class="text-slate-400 text-sm">Solidifying the nest. We help you build a foundation that withstands any storm.</p>
+        </div>
+        <div class="glass p-8 rounded-3xl border-indigo-500/30">
+            <h3 class="text-xl font-bold mb-2">Acceleration</h3>
+            <p class="text-slate-400 text-sm">Catching the updraft. Rapid growth strategies to outpace the competition.</p>
+        </div>
+        <div class="glass p-8 rounded-3xl">
+            <h3 class="text-xl font-bold mb-2">Coordination</h3>
+            <p class="text-slate-400 text-sm">Moving as one. Aligning your team for collective, effortless success.</p>
+        </div>
+    </section>
+
+    <footer class="mt-24 text-slate-500 text-xs uppercase tracking-widest">
+        &copy; 2026 Starling Start. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
